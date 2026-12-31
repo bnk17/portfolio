@@ -42,6 +42,7 @@
 
 :root,
 [data-mode='light'] {
+  --pop-highlight: rgba(255, 255, 255, 0.7);
   --background: #ffffff;
   --foreground: #09090b;
   --card: #ffffff;
@@ -59,6 +60,7 @@
 }
 
 [data-mode='dark'] {
+  --pop-highlight: rgba(255, 255, 255, 0.07);
   --background: #09090b;
   --foreground: #fafafa;
   --card: #0c0c0f;
@@ -179,6 +181,7 @@
 }
 
 .bar-in {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -364,6 +367,207 @@ html {
 @media (prefers-reduced-motion: reduce) {
   body,
   .ib {
+    transition: none;
+  }
+}
+
+/* ── Contact popover (#pop) ──────────────────────────────────────────────── */
+
+.contact {
+  display: flex;
+}
+
+.pop {
+  position: absolute;
+  top: calc(100% + 2px);
+  right: 24px;
+  z-index: 40;
+  width: min(344px, calc(100vw - 40px));
+  padding: 6px;
+  border-radius: 24px;
+  background: var(--card);
+  box-shadow:
+    0 0 0 1px var(--border),
+    inset 0 1px 0 var(--pop-highlight),
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    0 8px 24px -6px rgba(0, 0, 0, 0.1),
+    0 24px 48px -12px rgba(0, 0, 0, 0.16);
+  visibility: hidden;
+  outline: none;
+}
+
+/* Bridge the gap between the Contact button and the menu for mouse travel. */
+.pop::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -16px;
+  height: 16px;
+}
+
+@media (max-width: 640px) {
+  .pop {
+    right: 20px;
+  }
+}
+
+.phead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px 8px 8px;
+}
+
+.av {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow:
+    0 0 0 2px var(--card),
+    0 0 0 3px var(--border);
+}
+
+.av img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chip {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--pill);
+  background: var(--muted);
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.chip svg {
+  width: 11px;
+  height: 11px;
+  color: var(--muted-foreground);
+}
+
+.crow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 12px 8px 8px;
+  border: 0;
+  border-radius: 18px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.crow:hover,
+.crow:focus-visible {
+  background: var(--hover);
+}
+
+.crow:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+
+.crow .tile {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--muted);
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1px var(--border);
+  transition:
+    background-color 0.25s var(--ease),
+    color 0.25s var(--ease);
+}
+
+.crow .tile svg {
+  width: 14px;
+  height: 14px;
+}
+
+.crow:hover .tile,
+.crow:focus-visible .tile {
+  background: var(--foreground);
+  color: var(--background);
+}
+
+.crow-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.crow .ttl {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.014em;
+  color: var(--foreground);
+}
+
+.crow .sub {
+  font-size: 12.5px;
+  color: var(--muted-foreground);
+  overflow-wrap: anywhere;
+}
+
+.crow .trail {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-left: auto;
+  color: var(--muted-foreground);
+  transition: transform 0.25s var(--ease);
+}
+
+.crow:hover .trail {
+  transform: translateY(-1px);
+}
+
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: -40px;
+  translate: -50% 0;
+  padding: 6px 12px;
+  border-radius: var(--pill);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: var(--btn-sh);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crow .tile,
+  .crow .trail {
     transition: none;
   }
 }

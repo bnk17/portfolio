@@ -1,4 +1,10 @@
 {
+  "contact": {
+      "title": "Contact",
+      "hiring": "Hiring me?",
+      "cv": "Download my CV",
+      "copied": "{{email}} copied"
+  },
   "seo": {
     "home": {
       "title": "Boris Nkuako | Software Engineer",
