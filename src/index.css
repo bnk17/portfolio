@@ -788,3 +788,65 @@ body {
     height: 20px;
   }
 }
+
+/* ── Stack marquee ───────────────────────────────────────────────────────── */
+
+.stack-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 12%,
+    #000 88%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 12%,
+    #000 88%,
+    transparent
+  );
+}
+
+.stack-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.stack-item {
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding-right: 48px;
+}
+
+.stack-logo {
+  display: block;
+  width: 28px;
+  height: 28px;
+  color: var(--foreground);
+  transition: transform 0.25s var(--ease);
+}
+
+.stack-static {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 48px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--foreground);
+}
+
+.stack-static .stack-logo {
+  color: inherit;
+}
+
+/* Hover lift only where a fine pointer exists, never on touch. */
+@media (hover: hover) and (pointer: fine) {
+  .stack-logo:hover {
+    transform: translateY(-3px);
+  }
+}
