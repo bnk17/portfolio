@@ -38,10 +38,10 @@ export default function LanguageSwitcher({
         aria-expanded={isOpen}
       >
         <Languages size={14} />
-        <span className="text-zinc-600 uppercase">{currentLocale.code}</span>
+        <span className="lang-code text-zinc-600 uppercase">{currentLocale.code}</span>
         <ChevronDown
           size={12}
-          className={`text-zinc-400 transition-transform duration-200 ${
+          className={`lang-chev text-zinc-400 transition-transform duration-200 ${
             isOpen ? 'rotate-180' : ''
           }`}
         />

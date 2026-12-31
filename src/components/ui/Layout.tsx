@@ -3,9 +3,10 @@ import { Navbar } from '../Navbar';
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
-    <main className="max-w-9xl mx-auto min-h-screen bg-transparent px-6">
+    <>
       <Navbar />
-      {children}
+      <main className="max-w-9xl mx-auto min-h-screen bg-transparent px-6">
+        {children}
       <footer className="p-5 text-center font-mono text-[11px] font-medium tracking-widest text-zinc-600 uppercase">
         © 2026. Made by{' '}
         <a
@@ -17,6 +18,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           Boris N'Kuako
         </a>
       </footer>
-    </main>
+      </main>
+    </>
   );
 }
