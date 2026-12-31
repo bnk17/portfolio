@@ -571,3 +571,220 @@ html {
     transition: none;
   }
 }
+
+/* ── Layout primitives ───────────────────────────────────────────────────── */
+
+body {
+  font-size: 15px;
+  line-height: 1.6;
+  letter-spacing: -0.006em;
+}
+
+/* Content column: 860px, centred, safe-area aware gutters. */
+.col {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 24px;
+  padding-left: max(24px, env(safe-area-inset-left));
+  padding-right: max(24px, env(safe-area-inset-right));
+}
+
+@media (max-width: 640px) {
+  .col {
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
+}
+
+/* Section spacing: 88px (56px mobile); Projects follows Stack at 44px (32px). */
+.sec {
+  margin-top: 88px;
+}
+
+.sec-tight {
+  margin-top: 44px;
+}
+
+@media (max-width: 640px) {
+  .sec {
+    margin-top: 56px;
+  }
+  .sec-tight {
+    margin-top: 32px;
+  }
+}
+
+.label {
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+
+/* Keeps an inline unit together so it never ends a line on its own. */
+.nw {
+  white-space: nowrap;
+}
+
+/* Pill buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--pill);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: var(--btn-sh);
+  transition:
+    background-color 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn:focus-visible,
+.hero-link:focus-visible,
+.crow:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-linkedin {
+  background: #0a66c2;
+  color: #ffffff;
+}
+
+.btn-linkedin:hover {
+  background: #004182;
+}
+
+.btn-logo {
+  width: 17px;
+  height: 17px;
+}
+
+@media (max-width: 640px) {
+  .btn {
+    height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
+
+/* ── Hero ────────────────────────────────────────────────────────────────── */
+
+.hero {
+  padding-top: 72px;
+}
+
+.hero-name {
+  margin: 0;
+  font-size: clamp(1.7rem, 3.4vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: var(--foreground);
+}
+
+.hero-intro {
+  margin: 20px 0 0;
+  font-size: 16px;
+  line-height: 1.95;
+  color: var(--muted-foreground);
+}
+
+.hero-lead,
+.hero-rest strong {
+  color: var(--foreground);
+}
+
+.hero-rest strong {
+  font-weight: 500;
+}
+
+.hero-link {
+  color: var(--foreground);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s var(--ease);
+}
+
+.hero-link:hover {
+  text-decoration-color: var(--foreground);
+}
+
+.chip-i {
+  display: inline-grid;
+  place-items: center;
+  position: relative;
+  top: -1px;
+  vertical-align: middle;
+  width: 22px;
+  height: 22px;
+  margin-right: 4px;
+  border-radius: 7px;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.chip-green {
+  background: #22c55e;
+}
+.chip-blue {
+  background: #3b82f6;
+}
+.chip-orange {
+  background: #f97316;
+}
+.chip-violet {
+  background: #8b5cf6;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 36px;
+  }
+  .hero-name {
+    margin-top: 0;
+    font-size: 1.85rem;
+  }
+  .hero-intro {
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+  .chip-i {
+    width: 20px;
+    height: 20px;
+  }
+}

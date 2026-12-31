@@ -5,7 +5,7 @@ export default function Layout({ children }: { children: ReactNode }) {
   return (
     <>
       <Navbar />
-      <main className="max-w-9xl mx-auto min-h-screen bg-transparent px-6">
+      <main className="max-w-9xl mx-auto min-h-screen bg-transparent">
         {children}
       <footer className="p-5 text-center font-mono text-[11px] font-medium tracking-widest text-zinc-600 uppercase">
         © 2026. Made by{' '}
