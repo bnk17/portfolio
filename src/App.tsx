@@ -8,7 +8,7 @@ export default function App() {
   return (
     <HelmetProvider>
       <LazyMotion features={domAnimation} strict>
-        <div className="min-h-screen bg-zinc-50/50">
+        <div className="min-h-screen bg-[var(--background)]">
           {element}
         </div>
       </LazyMotion>

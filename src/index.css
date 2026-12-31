@@ -130,15 +130,19 @@
 @layer base {
   html,
   body {
-    background-color: #fafafa;
+    background-color: var(--background);
     scroll-behavior: smooth;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
   }
 
   body {
-    @apply text-foreground font-sans antialiased;
+    @apply font-sans antialiased;
+    color: var(--foreground);
     -moz-osx-font-smoothing: grayscale;
+    transition:
+      background-color 0.3s,
+      color 0.3s;
   }
 
   h1,
@@ -250,6 +254,9 @@
 }
 
 @media (max-width: 380px) {
+  .nl-exp {
+    display: none;
+  }
   .nl {
     padding: 0 7px;
   }
@@ -261,6 +268,9 @@
 @media (max-width: 340px) {
   .bar-in {
     gap: 4px;
+  }
+  .nav-r {
+    gap: 0;
   }
   .nl {
     padding: 0 5px;
@@ -283,10 +293,77 @@ html {
   .lang-chev {
     display: none;
   }
+  .lang-btn {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+@media (min-width: 341px) and (max-width: 440px) {
+  .bar-in {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 440px) {
+  .nl {
+    padding: 0 8px;
+  }
 }
 
 @media (max-width: 340px) {
   .lang-code {
     display: none;
+  }
+}
+
+/* ── Theme toggle (.ib) ──────────────────────────────────────────────────── */
+
+:root,
+[data-mode='light'] {
+  color-scheme: light;
+}
+
+[data-mode='dark'] {
+  color-scheme: dark;
+}
+
+.ib {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--foreground);
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease);
+}
+
+.ib:hover {
+  background: var(--hover);
+}
+
+.ib:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.ib .ib-moon,
+[data-mode='dark'] .ib .ib-sun {
+  display: none;
+}
+
+[data-mode='dark'] .ib .ib-moon {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .ib {
+    transition: none;
   }
 }

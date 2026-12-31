@@ -2,11 +2,12 @@ import { useTranslation } from 'react-i18next';
 import { Combine } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import { ContactTrigger } from './ContactTrigger';
+import { ThemeToggle } from './ThemeToggle';
 
 const SECTION_LINKS = [
   { id: 'skills', key: 'nav.stack', className: 'nl-stack' },
   { id: 'projects', key: 'nav.projects', className: '' },
-  { id: 'experience', key: 'nav.experience', className: '' },
+  { id: 'experience', key: 'nav.experience', className: 'nl-exp' },
 ] as const;
 
 export function Navbar() {
@@ -35,6 +36,7 @@ export function Navbar() {
           ))}
           <ContactTrigger />
           <LanguageSwitcher />
+          <ThemeToggle />
         </nav>
       </div>
     </header>
