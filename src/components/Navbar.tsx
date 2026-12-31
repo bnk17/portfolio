@@ -15,8 +15,12 @@ export function Navbar() {
   return (
     <header className="bar">
       <div className="bar-in">
-        <a href="/#top" className="brand" aria-label={t('nav.home')}>
-          <Combine size={16} strokeWidth={1.75} aria-hidden="true" />
+        <a
+          href="/#top"
+          className="brand group"
+          aria-label={t('nav.home')}
+        >
+          <Combine className="size-6 text-zinc-900 transition-transform duration-300 group-hover:rotate-12 group-hover:text-blue-600" />
         </a>
 
         <nav aria-label={t('nav.main')} className="nav-r">
