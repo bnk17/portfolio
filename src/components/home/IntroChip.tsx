@@ -1,3 +1,4 @@
+import { Children, type ReactNode } from 'react';
 import { Flag, Scale, Sparkles, Users, type LucideIcon } from 'lucide-react';
 
 export type ChipTone = 'green' | 'blue' | 'orange' | 'violet';
@@ -9,15 +10,16 @@ const ICONS: Record<ChipTone, LucideIcon> = {
   violet: Sparkles,
 };
 
-type Props = { tone: ChipTone; phrase: string };
+type Props = { tone: ChipTone; children: ReactNode };
 
 /**
  * Key phrase led by an icon chip. The chip and the phrase's first word sit in
  * one nowrap group, so the chip never ends a line on its own.
  */
-export function IntroChip({ tone, phrase }: Props) {
+export function IntroChip({ tone, children }: Props) {
   const Icon = ICONS[tone];
-  const [first, ...rest] = phrase.split(' ');
+  // Trans hands the tag's text over as a node list; the phrase is plain text.
+  const [first, ...rest] = Children.toArray(children).join('').split(' ');
   return (
     <strong className="hero-key">
       <span className="nw">
