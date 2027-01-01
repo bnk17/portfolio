@@ -340,7 +340,7 @@ export default function ProjectDetail({ slug }: { slug?: string }) {
       </aside>
 
       {/* 2. Main Scrollable Container */}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 md:px-0">
+      <div className="col">
         {/* Back Button Container */}
         <div className="pt-6 md:pt-8">
           <button

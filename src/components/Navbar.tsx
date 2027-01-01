@@ -31,8 +31,10 @@ export function Navbar() {
             </a>
           ))}
           <ContactTrigger />
-          <LanguageSwitcher />
-          <ThemeToggle />
+          <div className="nav-tools">
+            <LanguageSwitcher />
+            <ThemeToggle />
+          </div>
         </nav>
       </div>
     </header>
