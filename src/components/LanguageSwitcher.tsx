@@ -33,7 +33,7 @@ export default function LanguageSwitcher({
     <div ref={containerRef} className={`relative ${className}`}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="lang-btn flex items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--card)] px-3 py-1.5 text-[13px] font-medium text-[var(--foreground)] transition-all hover:bg-[var(--hover)] active:scale-95"
+        className="lang-btn flex items-center gap-2 rounded-lg bg-[var(--card)] px-3 py-1.5 text-[13px] font-medium text-[var(--foreground)] transition-all hover:bg-[var(--hover)] active:scale-95"
         aria-label="Select language"
         aria-expanded={isOpen}
       >
