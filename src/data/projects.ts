@@ -105,7 +105,7 @@ export const useGetProjects = (): ProjectDetail[] => {
         role: t('projects.ouileep.role'),
         images: {
           cover_img: '/assets/image/ouileep/ouileep-cover.png',
-          logo_img: '/assets/image/ouileep-logo.png',
+          logo_img: '/assets/image/ouileep/ouileep-cover.png',
           architecture_img: '/assets/image/ouileep/ouileep-architecture.webp',
         },
         techStack: t('projects.ouileep.tools', {
@@ -288,6 +288,7 @@ export const useGetProjects = (): ProjectDetail[] => {
         role: t('projects.petitpals.role'),
         images: {
           cover_img: '/assets/image/petitpals/petitpals-cover.webp',
+          logo_img: '/assets/image/petitpals/petitpals-logo.png',
         },
         liveUrl: 'https://petitpals.app',
         techStack: t('projects.petitpals.tools', {
