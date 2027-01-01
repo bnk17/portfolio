@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { Hero } from '@/components/home/Hero';
 import { Stack } from '@/components/home/Stack';
 import { Projects } from '@/components/home/Projects';
+import { Experience } from '@/components/home/Experience';
+import { Writing } from '@/components/home/Writing';
 
 export function Home() {
   const { t } = useTranslation();
@@ -20,6 +22,8 @@ export function Home() {
       <Hero />
       <Stack />
       <Projects />
+      <Experience />
+      <Writing />
     </div>
   );
 }

@@ -367,5 +367,45 @@
       "email": "nkuako.boris@gmail.com",
       "linkedin": "https://linkedin.com/in/boris-nkuako"
     }
-  }
+  },
+    "experience": {
+      "label": "Expérience",
+      "current": "Actuel",
+      "mywip": {
+        "company": "Mywip",
+        "role": "Ingénieur logiciel fullstack",
+        "dates": "Sept 2025 – Aujourd’hui",
+        "location": "Paris, France",
+        "summary": "Responsable de bout en bout d’une plateforme de suivi de chantier et de valeur acquise : un produit NestJS et React multi-tenant qui transforme les devis clients en avancement et reporting de valeur acquise en temps réel."
+      },
+      "propershot": {
+        "company": "Propershot / Diffusely",
+        "suffix": "(ex Meero)",
+        "role": "Ingénieur logiciel",
+        "dates": "Juin 2022 – Juil. 2025",
+        "location": "Paris, France",
+        "summary": "Livré trois fonctionnalités d’IA pour un produit immobilier (home staging virtuel, visites vidéo, générateur d’annonces par LLM) et mené la refonte de l’onboarding, accélérant la croissance organique."
+      },
+      "decathlon": {
+        "company": "Decathlon",
+        "role": "Développeur frontend",
+        "dates": "Mars – Mai 2022",
+        "location": "Paris, France",
+        "summary": "Développé des composants web HTML et CSS accessibles à partir de maquettes UI, lors d’une mission frontend de trois mois."
+      }
+    },
+    "writing": {
+      "label": "Writing",
+      "segment": {
+        "title": "Segment: The Customer Data Platform You Didn't Know You Needed",
+        "meta": "Medium · sept. 2023 · 6 min de lecture"
+      }
+    },
+    "hero": {
+      "name": "Boris N'Kuako",
+      "lead": "Développeur fullstack <stack>(TypeScript, Node.js, React)</stack> chez <company>Mywip</company>, précédemment chez <previous>Propershot</previous>.",
+      "rest": "<br/>Je <green>travaille étroitement avec le produit et le design</green>, pour <blue>transformer les objectifs métier en systèmes de production fiables</blue>, <orange>porter les fonctionnalités de bout en bout</orange>. J’<violet>utilise Claude Code et Codex</violet> comme assistants, dans un harness encadré par du human-in-the-loop (<review>relecture systématique</review>, <typing>typage rigoureux</typing>, <tests>tests</tests> et <oversight>aucune validation sans contrôle humain</oversight>).",
+      "contact": "Me contacter",
+      "linkedin": "LinkedIn"
+    }
 }

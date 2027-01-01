@@ -415,5 +415,45 @@
       "email": "nkuako.boris@gmail.com",
       "linkedin": "https://linkedin.com/in/boris-nkuako"
     }
-  }
+  },
+    "experience": {
+      "label": "Experience",
+      "current": "Current",
+      "mywip": {
+        "company": "Mywip",
+        "role": "Fullstack Software Engineer",
+        "dates": "Sept 2025 – Now",
+        "location": "Paris, France",
+        "summary": "Own a construction WIP and earned-value platform end to end: a multi-tenant NestJS and React product that turns client quotes into live progress and earned-value reporting."
+      },
+      "propershot": {
+        "company": "Propershot / Diffusely",
+        "suffix": "(ex Meero)",
+        "role": "Software Engineer",
+        "dates": "Jun 2022 – Jul 2025",
+        "location": "Paris, France",
+        "summary": "Shipped three AI features for a real estate product (virtual staging, video tours, an LLM ad generator) and led the onboarding redesign, accelerating organic growth."
+      },
+      "decathlon": {
+        "company": "Decathlon",
+        "role": "Frontend Developer",
+        "dates": "Mar – May 2022",
+        "location": "Paris, France",
+        "summary": "Built accessible HTML and CSS web components from UI mockups during a three-month frontend mission."
+      }
+    },
+    "writing": {
+      "label": "Writing",
+      "segment": {
+        "title": "Segment: The Customer Data Platform You Didn't Know You Needed",
+        "meta": "Medium · Sep 2023 · 6 min read"
+      }
+    },
+    "hero": {
+      "name": "Boris N'Kuako",
+      "lead": "Fullstack engineer (TypeScript, Node.js, React) at <company>Mywip</company>, previously <previous>Propershot</previous>.",
+      "rest": "<br/>I <green>work closely with Product and Design</green>, to <blue>turn business goals into reliable production systems</blue>, <orange>own features end to end</orange>. I <violet>use Claude Code and Codex</violet> as tightly scoped assistants, in a harness governed by human-in-the-loop (<review>systematic review</review>, <typing>strict typing</typing>, <tests>tests</tests>, and <oversight>no validation without human oversight</oversight>).",
+      "contact": "Get in touch",
+      "linkedin": "LinkedIn"
+    }
 }
