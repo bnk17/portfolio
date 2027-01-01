@@ -850,3 +850,92 @@ body {
     transform: translateY(-3px);
   }
 }
+
+/* ── List rows (Projects, Writing) ───────────────────────────────────────── */
+
+.lrows {
+  margin: 0 -12px;
+  padding: 0;
+  list-style: none;
+}
+
+.lrow {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.2s var(--ease);
+}
+
+.lrow:hover {
+  background: var(--hover);
+}
+
+.lrow:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.lrow-lead {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+}
+
+.lrow-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.lrow-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.lrow-sub {
+  font-size: 14px;
+  color: var(--muted-foreground);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lrow-arrow {
+  width: 16px;
+  height: 16px;
+  color: var(--muted-foreground);
+  transition:
+    transform 0.2s var(--ease),
+    color 0.2s var(--ease);
+}
+
+.lrow:hover .lrow-arrow {
+  transform: translate(2px, -2px);
+  color: var(--foreground);
+}
+
+@media (max-width: 640px) {
+  .lrow {
+    align-items: start;
+  }
+  .lrow-sub {
+    white-space: normal;
+  }
+  .lrow-arrow {
+    margin-top: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lrow,
+  .lrow-arrow {
+    transition: none;
+  }
+}
