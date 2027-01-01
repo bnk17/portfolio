@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import { useTranslation } from 'react-i18next';
 import { Hero } from '@/components/home/Hero';
 import { Stack } from '@/components/home/Stack';
+import { Projects } from '@/components/home/Projects';
 
 export function Home() {
   const { t } = useTranslation();
@@ -18,6 +19,7 @@ export function Home() {
       </Helmet>
       <Hero />
       <Stack />
+      <Projects />
     </div>
   );
 }
